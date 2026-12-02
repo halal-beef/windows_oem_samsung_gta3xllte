@@ -1,0 +1,11 @@
+<FeatureManifest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://schemas.microsoft.com/embedded/2004/10/ImageUpdate" Revision="1" SchemaVersion="1.3">
+    <Drivers>
+        <BaseDriverPackages>
+            <DriverPackageFile Path="$(mspackageroot)\components\Platform\MSHC" Name="dwcmshc.inf" ID="dwcmshc"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\Platform\GPIO\Generic" Name="S5E7885GPIO.inf" ID="S5E7885GPIO"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\Platform\GPIO\Wakeup" Name="S5E7885GPIOWakeup.inf" ID="S5E7885GPIOWakeup"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\Platform\I2C" Name="S5E7885I2c.inf" ID="S5E7885I2c"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\Platform\Touch" Name="FTS1BA90ATouch.inf" ID="FTS1BA90ATouch"/>
+        </BaseDriverPackages>
+    </Drivers>
+</FeatureManifest>
